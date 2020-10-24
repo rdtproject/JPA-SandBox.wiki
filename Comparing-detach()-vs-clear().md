@@ -14,7 +14,7 @@ would be auto-commited as soon as transaction is over.
 
 ### The same two lines plus detach():  
 `course1.setName("Web Services - Updated");`  
-`em.detach(course1);`
+`em.detach(course1);`  
 `course2.setName("RESTful Services - Updated");`  
 
 Now auto-commit would work only for course2, as course1 is not tracked by em anymore.
