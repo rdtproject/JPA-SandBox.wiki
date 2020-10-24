@@ -1,11 +1,9 @@
+Code as below
 
 
-`
-    public void playWIthEntityManager() {  
-        LOGGER.info("playWIthEntityManager - start");  
-
+     public void playWithEntityManager() {
         Course course1 = new Course("Web Services");  
-        em.persist(course1);  
+        em.persist(course2);  
 
         Course course2 = new Course("RESTful Services");  
         em.persist(course2);  
@@ -19,4 +17,3 @@
 
         LOGGER.info("playWIthEntityManager - stop");  
     }
-`
