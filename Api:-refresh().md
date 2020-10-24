@@ -14,6 +14,7 @@ Code as below
         course2.setName("RESTful Services - updated");  
 
         em.refresh(course1);  
-
-        LOGGER.info("playWIthEntityManager - stop");  
     }
+
+will end up auto-committing of course 2.
+Course 1 after refresh has synchroized state with DB, so no update to be done.
