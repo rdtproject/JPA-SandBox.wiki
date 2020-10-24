@@ -6,9 +6,9 @@
 `Course course2 = new Course("RESTful Services");  `  
 `em.persist(course2);`
 
-By default code  
+By default botch changes  
 `course1.setName("Web Services - Updated");`  
-`course1.setName("RESTful Services - Updated");`  
+`course2.setName("RESTful Services - Updated");`  
 
 would be auto-commited as soon as transaction is over.  
 
