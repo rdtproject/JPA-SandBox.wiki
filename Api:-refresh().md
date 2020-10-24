@@ -18,3 +18,5 @@ Code as below
 
 will end up auto-committing of course 2.
 Course 1 after refresh has synchroized state with DB, so no update to be done.
+
+Sometimes we face situation where we application database is modified with some external application/agent and thus corresponding hibernate entity in your application actually becomes out of sync with it’s database representation i.e. having old data. In this case, you can use session.refresh() method to re-populate the entity with latest data available in database.
